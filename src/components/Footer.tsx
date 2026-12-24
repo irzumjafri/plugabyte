@@ -11,6 +11,8 @@ export default function Footer() {
           <Link href="/rescue">Rescue</Link>
           <Link href="/work">Work</Link>
           <Link href="/about">About</Link>
+          <a href="https://noodlebell.plugabyte.com/">NoodleBell</a>
+          <a href="https://honeymoney.plugabyte.com/">HoneyMoney</a>
           <a href="mailto:hello@plugabyte.com">hello@plugabyte.com</a>
         </div>
         <p className={styles.place}>

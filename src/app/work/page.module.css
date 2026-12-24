@@ -249,6 +249,95 @@
   margin-top: 18px;
 }
 
+/* ---- studio products band --------------------------------------------- */
+
+.products {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: clamp(56px, 7vw, 88px) clamp(20px, 5vw, 64px) 0;
+}
+
+.productsEyebrow {
+  margin: 0 0 12px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--pb-azure);
+}
+
+.productsTitle {
+  margin: 0 0 28px;
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: clamp(26px, 3.6vw, 38px);
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+  color: #fff;
+}
+
+.productGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.productCard {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 28px;
+  border-radius: 10px;
+  border: 1px solid rgba(143, 184, 232, 0.16);
+  background: rgba(255, 255, 255, 0.025);
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 160ms ease, background 160ms ease, transform 160ms ease;
+}
+
+.productCard:hover {
+  border-color: var(--pb-azure);
+  background: rgba(82, 168, 253, 0.06);
+  transform: translateY(-2px);
+}
+
+.productTag {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--pb-text-faint);
+}
+
+.productName {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 24px;
+  letter-spacing: -0.03em;
+  color: #fff;
+}
+
+.productDesc {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--pb-text-muted);
+}
+
+.productLink {
+  margin-top: 6px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--pb-azure);
+}
+
+@media (max-width: 720px) {
+  .productGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
 .closeGhost {
   width: clamp(130px, 16vw, 210px);
   aspect-ratio: 1;
@@ -263,11 +352,10 @@
   }
 
   .closeEmail {
-  display: block;
-  margin-top: 18px;
-}
+    display: inline-block;
+  }
 
-.closeGhost {
+  .closeGhost {
     width: 132px;
   }
 }

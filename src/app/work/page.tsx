@@ -82,6 +82,31 @@ export default function WorkPage() {
 
         </div>
 
+        <section className={styles.products} aria-labelledby="studio-products-heading">
+          <p className={styles.productsEyebrow}>Studio products</p>
+          <h2 id="studio-products-heading" className={styles.productsTitle}>
+            Built &amp; run in-house.
+          </h2>
+          <div className={styles.productGrid}>
+            <a href="https://noodlebell.plugabyte.com/" className={styles.productCard}>
+              <span className={styles.productTag}>Fitness · App</span>
+              <h3 className={styles.productName}>NoodleBell</h3>
+              <p className={styles.productDesc}>
+                A gym buddy wrapped in noodles — smart workout splits, exercise swaps, rest timer, and real PR tracking.
+              </p>
+              <span className={styles.productLink}>Visit noodlebell.plugabyte.com →</span>
+            </a>
+            <a href="https://honeymoney.plugabyte.com/" className={styles.productCard}>
+              <span className={styles.productTag}>Finance · App</span>
+              <h3 className={styles.productName}>HoneyMoney</h3>
+              <p className={styles.productDesc}>
+                Personal money tracking designed to stay calm, fast, and easy to stick with every day.
+              </p>
+              <span className={styles.productLink}>Visit honeymoney.plugabyte.com →</span>
+            </a>
+          </div>
+        </section>
+
         <section className={styles.close}>
           <div className={styles.closeInner}>
             <p className={styles.closeEyebrow}>Yours is next</p>
